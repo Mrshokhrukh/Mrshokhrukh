@@ -16,9 +16,6 @@ I also teach. I'm building **[shokhrukhtech.uz](https://shokhrukhtech.uz)**, a l
 - Telegram-bot sign-in as the main login, with SMS OTP as a fallback
 - Self-hosted on Hetzner: push-to-deploy CI/CD, plus daily encrypted database backups to off-site storage
 
-**[takamil.uz](https://takamil.uz)** is a life-planning platform where plans cascade from 5-year goals down to daily tasks, and every level stays editable.
-- Runs on AWS: EC2, Elastic IP, Nginx reverse proxy, TLS
-
 ---
 
 ### Stack
